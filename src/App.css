@@ -1,0 +1,27 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  text-align: center;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.content-area {
+  padding: 2rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.bg-light {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.bg-dark {
+  background-color: #333;
+  color: #f0f0f0;
+}
